@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Audio Player</title>
+    <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+
+    <div class="player-wrapper">
+        <div class="music-container" id="music-container">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=500" alt="music-cover" id="cover">
+            </div>
+
+            <div class="navigation">
+                <div class="music-info">
+                    <h4 id="title">Midnight City</h4>
+                    <p>M83</p>
+                    <div class="progress-container" id="progress-container">
+                        <div class="progress" id="progress"></div>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="prev" class="action-btn">
+                        <i class="fas fa-backward">⏮</i>
+                    </button>
+                    <button id="play" class="action-btn action-btn-big">
+                        <i class="fas fa-play" id="play-icon">▶</i>
+                    </button>
+                    <button id="next" class="action-btn">
+                        <i class="fas fa-forward">⏭</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
